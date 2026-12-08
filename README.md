@@ -4,5 +4,3 @@ Software engineer specializing in responsive, user-centered applications across 
 
 
 [![gitquest](./gitquest/card.svg)](https://github.com/VassoD/gitquest#achievements-and-classes)
-
-[![gitquest achievements](./gitquest/achievements.svg)](https://github.com/VassoD/gitquest#achievements)
